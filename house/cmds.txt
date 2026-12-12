@@ -1,0 +1,1292 @@
+##### layer
+[
+  {
+    "aliases": [
+      "la",
+      "layers",
+      "-layer"
+    ],
+    "enabled": true,
+    "id": "layer",
+    "interactive": true,
+    "label": "Layers",
+    "menu": [
+      "Format",
+      "Layers"
+    ],
+    "params": "{} → layers, states (typed -LAYER: option prompts)",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "layer.new",
+    "interactive": false,
+    "label": "New Layer",
+    "menu": [],
+    "params": "{name, color?, linetype?, lineweight? (mm), current?: bool}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "layer.set",
+    "interactive": false,
+    "label": "Set Layer Properties",
+    "menu": [],
+    "params": "{name, on?, frozen?, locked?, plot?, color?, linetype?, lineweight?, transparency?, description?, newVpFreeze?, plotStyle? (named plot style), newName?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "clayer"
+    ],
+    "enabled": true,
+    "id": "layer.current",
+    "interactive": false,
+    "label": "Make Current",
+    "menu": [
+      "Format",
+      "Layer Tools",
+      "Make Current"
+    ],
+    "params": "{name}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "layer.delete",
+    "interactive": false,
+    "label": "Delete Layer",
+    "menu": [],
+    "params": "{name}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "laymcur",
+    "interactive": false,
+    "label": "Make Object's Layer Current",
+    "menu": [],
+    "params": "{handles?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "laymch",
+    "interactive": false,
+    "label": "Layer Match",
+    "menu": [
+      "Format",
+      "Layer Tools",
+      "Layer Match"
+    ],
+    "params": "{handles?, layer}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "laycur",
+    "interactive": true,
+    "label": "Change to Current Layer",
+    "menu": [
+      "Format",
+      "Layer Tools",
+      "Change to Current Layer"
+    ],
+    "params": "{handles?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "layiso",
+    "interactive": false,
+    "label": "Isolate Layer",
+    "menu": [
+      "Format",
+      "Layer Tools",
+      "Isolate Layer"
+    ],
+    "params": "{handles?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "layuniso",
+    "interactive": false,
+    "label": "Unisolate Layer",
+    "menu": [
+      "Format",
+    
+##### line
+[
+  {
+    "aliases": [
+      "l"
+    ],
+    "enabled": true,
+    "id": "line",
+    "interactive": true,
+    "label": "Line",
+    "menu": [
+      "Draw",
+      "Line"
+    ],
+    "params": "{points: [[x,y],...], closed?: bool}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "pl"
+    ],
+    "enabled": true,
+    "id": "pline",
+    "interactive": true,
+    "label": "Polyline",
+    "menu": [
+      "Draw",
+      "Polyline"
+    ],
+    "params": "{vertices: [[x,y] | {p:[x,y], bulge, startWidth, endWidth}], closed?, width?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "xl"
+    ],
+    "enabled": true,
+    "id": "xline",
+    "interactive": true,
+    "label": "Construction Line",
+    "menu": [
+      "Draw",
+      "Construction Line"
+    ],
+    "params": "{base, through} | {base, angle (degrees)} | {base, hor|ver: true} | {vertex, start, end} (bisect) | {handle, distance, side} | {handle, through} (offset)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "spl"
+    ],
+    "enabled": true,
+    "id": "spline",
+    "interactive": true,
+    "label": "Spline",
+    "menu": [
+      "Draw",
+      "Spline",
+      "Fit Points"
+    ],
+    "params": "{fit: [[x,y],...], closed?, knots?: chord|sqrt|uniform, startTangent?, endTangent? ([dx,dy]), tolerance?} | {control: [...], degree?} | {object: handle|true, handles?} (polyline to spline)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dt",
+      "dtext"
+    ],
+    "enabled": true,
+    "id": "text",
+    "interactive": true,
+    "label": "Single Line Text",
+    "menu": [
+      "Draw",
+      "Text",
+      "Single Line Text"
+    ],
+    "params": "{at, text, height?, rotation? (degrees), justify?: L|C|R|M|TL|TC|TR|ML|MC|MR|BL|BC|BR}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "t",
+      "mt"
+    ],
+    "enabled": true,
+    "id": "mtext",
+    "interactive": true,
+    "label": "Multiline Text",
+    "menu": [
+      "Draw",
+      "Text",
+      "Multiline Text..."
+    ],
+    "params": "{at, text, height?, width?, attach?: 1..9 | justify?: TL..BR, rotation?, style?, lineSpacing?, lineSpacingExact?, list?: bullet|number|lower|upper, indent?, firstIndent?, rightIndent?, tabs?: [..], align?: left|center|right|justify|distributed, columns?: {type: static|dynamic, count?, gutter?, height, heights?, reversed?}} (indents and tabs in text heights; width = one column)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "3p"
+    ],
+    "enabled": true,
+    "id": "3dpoly",
+    "interactive": true,
+    "label": "
+##### pline
+[
+  {
+    "aliases": [
+      "pl"
+    ],
+    "enabled": true,
+    "id": "pline",
+    "interactive": true,
+    "label": "Polyline",
+    "menu": [
+      "Draw",
+      "Polyline"
+    ],
+    "params": "{vertices: [[x,y] | {p:[x,y], bulge, startWidth, endWidth}], closed?, width?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "spl"
+    ],
+    "enabled": true,
+    "id": "spline",
+    "interactive": true,
+    "label": "Spline",
+    "menu": [
+      "Draw",
+      "Spline",
+      "Fit Points"
+    ],
+    "params": "{fit: [[x,y],...], closed?, knots?: chord|sqrt|uniform, startTangent?, endTangent? ([dx,dy]), tolerance?} | {control: [...], degree?} | {object: handle|true, handles?} (polyline to spline)",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "spline.cv",
+    "interactive": true,
+    "label": "Control Vertices",
+    "menu": [
+      "Draw",
+      "Spline",
+      "Control Vertices"
+    ],
+    "params": "{control: [[x,y],...], degree?: 1..10 (default 3), closed?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "spe"
+    ],
+    "enabled": true,
+    "id": "splinedit",
+    "interactive": true,
+    "label": "Spline",
+    "menu": [
+      "Modify",
+      "Object",
+      "Spline"
+    ],
+    "params": "{handle, option: close|open|join|reverse|refit|purge|polyline|move|fitmove|fitadd|fitdelete|kink|tangents|tolerance|vertexadd|vertexmove|vertexdelete|weight|elevate, handles2? (join), fit?, index?, to?, before?: bool (fitadd), at? (kink, vertexadd), start?, end? (tangent directions; null = default), tolerance?, weight?, order? (elevate), precision?}",
+    "shortcut": null
+  }
+]
+##### polyline
+[
+  {
+    "aliases": [
+      "pl"
+    ],
+    "enabled": true,
+    "id": "pline",
+    "interactive": true,
+    "label": "Polyline",
+    "menu": [
+      "Draw",
+      "Polyline"
+    ],
+    "params": "{vertices: [[x,y] | {p:[x,y], bulge, startWidth, endWidth}], closed?, width?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "3p"
+    ],
+    "enabled": true,
+    "id": "3dpoly",
+    "interactive": true,
+    "label": "3D Polyline",
+    "menu": [
+      "Draw",
+      "3D Polyline"
+    ],
+    "params": "{points: [[x,y,z?],...], closed?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "pe"
+    ],
+    "enabled": true,
+    "id": "pedit",
+    "interactive": true,
+    "label": "Polyline",
+    "menu": [
+      "Modify",
+      "Object",
+      "Polyline"
+    ],
+    "params": "{handle | handles, option: close|open|join|width|fit|spline|decurve|reverse|ltypegen|vertex, width?, handles2? (join), fuzz?, action?: move|insert|straighten|break|width|regen, index?, index2? (straighten, break), to?, startWidth?, endWidth?, tangents?: [{index, angle (deg) | direction}] (fit), convert?: bool}",
+    "shortcut": null
+  }
+]
+##### rect
+[
+  {
+    "aliases": [
+      "rec",
+      "rectangle"
+    ],
+    "enabled": true,
+    "id": "rectang",
+    "interactive": true,
+    "label": "Rectangle",
+    "menu": [
+      "Draw",
+      "Rectangle"
+    ],
+    "params": "{p1, p2 | dimensions: [l, w] (p2 picks the quadrant) | area + length|breadth, rotation? (deg), fillet?, chamfer?: [d1, d2], width?, elevation?, thickness?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.sed",
+    "interactive": true,
+    "label": "Start, End, Direction",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, End, Direction"
+    ],
+    "params": "{start, end, direction (degrees | [dx,dy])}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "revcloud",
+    "interactive": true,
+    "label": "Rectangular",
+    "menu": [
+      "Draw",
+      "Revision Cloud",
+      "Rectangular"
+    ],
+    "params": "{p1, p2} | {points: [...]} | {freehand: [...]} | {handle}, arcLength?, style?: normal|calligraphy, reverse?",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arrayrect",
+    "interactive": true,
+    "label": "Rectangular Array",
+    "menu": [
+      "Modify",
+      "Array",
+      "Rectangular Array"
+    ],
+    "params": "{handles?, rows, cols, rowSpacing, colSpacing, levels? (1), levelSpacing?, rowElevation?, axisAngle? (degrees), base? ([x, y], default the objects' centre), associative?: bool (default ARRAYASSOCIATIVITY, on)} → {handle (the array, when associative), created (copies)}",
+    "shortcut": null
+  }
+]
+##### text
+[
+  {
+    "aliases": [
+      "dt",
+      "dtext"
+    ],
+    "enabled": true,
+    "id": "text",
+    "interactive": true,
+    "label": "Single Line Text",
+    "menu": [
+      "Draw",
+      "Text",
+      "Single Line Text"
+    ],
+    "params": "{at, text, height?, rotation? (degrees), justify?: L|C|R|M|TL|TC|TR|ML|MC|MR|BL|BC|BR}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "t",
+      "mt"
+    ],
+    "enabled": true,
+    "id": "mtext",
+    "interactive": true,
+    "label": "Multiline Text",
+    "menu": [
+      "Draw",
+      "Text",
+      "Multiline Text..."
+    ],
+    "params": "{at, text, height?, width?, attach?: 1..9 | justify?: TL..BR, rotation?, style?, lineSpacing?, lineSpacingExact?, list?: bullet|number|lower|upper, indent?, firstIndent?, rightIndent?, tabs?: [..], align?: left|center|right|justify|distributed, columns?: {type: static|dynamic, count?, gutter?, height, heights?, reversed?}} (indents and tabs in text heights; width = one column)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dimted"
+    ],
+    "enabled": true,
+    "id": "dimtedit",
+    "interactive": true,
+    "label": "Dimension Text Edit",
+    "menu": [],
+    "params": "{handles?, at?: [x,y], mode?: home|angle|left|center|right, angle?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "eattext",
+    "interactive": true,
+    "label": "Data Extraction...",
+    "menu": [],
+    "params": "{blocks?: \"A*,B\" (block names, wildcards, default *), tags?: attribute tags to include (wildcards, default *), handles? (default: the block references in model space and every layout), combine?: bool (default true: identical rows once, with a Count column; false: one row per reference with handle, layer, position and rotation), file?: path (.csv; .txt is tab-separated), at?: [x,y] (insert a table there), title?: table title} → {columns, rows, file?, table?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "texttofront",
+    "interactive": true,
+    "label": "Bring Annotations to Front",
+    "menu": [],
+    "params": "{objects?: \"text\"|\"dimensions\"|\"leaders\"|\"all\" (default all)} → {moved}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "texttofront.text",
+    "interactive": false,
+    "label": "Text Objects Only",
+    "menu": [
+      "Tools",
+      "Draw Order",
+      "Bring Annotations to Front",
+      "Text Objects Only"
+    ],
+    "params": "{} → {moved}",
+    "shortcut": nul
+##### mtext
+[
+  {
+    "aliases": [
+      "t",
+      "mt"
+    ],
+    "enabled": true,
+    "id": "mtext",
+    "interactive": true,
+    "label": "Multiline Text",
+    "menu": [
+      "Draw",
+      "Text",
+      "Multiline Text..."
+    ],
+    "params": "{at, text, height?, width?, attach?: 1..9 | justify?: TL..BR, rotation?, style?, lineSpacing?, lineSpacingExact?, list?: bullet|number|lower|upper, indent?, firstIndent?, rightIndent?, tabs?: [..], align?: left|center|right|justify|distributed, columns?: {type: static|dynamic, count?, gutter?, height, heights?, reversed?}} (indents and tabs in text heights; width = one column)",
+    "shortcut": null
+  }
+]
+##### dim
+[
+  {
+    "aliases": [
+      "dli",
+      "dimlin"
+    ],
+    "enabled": true,
+    "id": "dimlinear",
+    "interactive": true,
+    "label": "Linear",
+    "menu": [
+      "Dimension",
+      "Linear"
+    ],
+    "params": "{p1, p2, at, rotation? (degrees; default: horizontal/vertical from `at`), text?} | {object: hex, at} (associative)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dal",
+      "dimali"
+    ],
+    "enabled": true,
+    "id": "dimaligned",
+    "interactive": true,
+    "label": "Aligned",
+    "menu": [
+      "Dimension",
+      "Aligned"
+    ],
+    "params": "{p1, p2, at, text?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dra",
+      "dimrad"
+    ],
+    "enabled": true,
+    "id": "dimradius",
+    "interactive": true,
+    "label": "Radius",
+    "menu": [
+      "Dimension",
+      "Radius"
+    ],
+    "params": "{handle, at?} | {center, point}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "ddi",
+      "dimdia"
+    ],
+    "enabled": true,
+    "id": "dimdiameter",
+    "interactive": true,
+    "label": "Diameter",
+    "menu": [
+      "Dimension",
+      "Diameter"
+    ],
+    "params": "{handle, at?} | {center, point}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dan",
+      "dimang"
+    ],
+    "enabled": true,
+    "id": "dimangular",
+    "interactive": true,
+    "label": "Angular",
+    "menu": [
+      "Dimension",
+      "Angular"
+    ],
+    "params": "{vertex, p1, p2, at} | {lines: [hex, hex], at} | {arc: hex, at} (associative)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dar"
+    ],
+    "enabled": true,
+    "id": "dimarc",
+    "interactive": true,
+    "label": "Arc Length",
+    "menu": [
+      "Dimension",
+      "Arc Length"
+    ],
+    "params": "{handle, at}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dor",
+      "dimord"
+    ],
+    "enabled": true,
+    "id": "dimordinate",
+    "interactive": true,
+    "label": "Ordinate",
+    "menu": [
+      "Dimension",
+      "Ordinate"
+    ],
+    "params": "{feature, leader, xtype?: bool}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dco",
+      "dimcont"
+    ],
+    "enabled": true,
+    "id": "dimcontinue",
+    "interactive": true,
+    "label": "Continue",
+    "menu": [
+      "Dimension",
+      "Continue"
+    ],
+    "params": "{points: [[x,y]...]} (continues the last linear dimension)",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "dba",
+      "dimbase"
+    ],
+    "enabled": true,
+    "id": "dimbaseline",
+    "interactive": true,
+    "la
+##### hatch
+[
+  {
+    "aliases": [
+      "h",
+      "bh",
+      "-hatch"
+    ],
+    "enabled": true,
+    "id": "hatch",
+    "interactive": true,
+    "label": "Hatch...",
+    "menu": [
+      "Draw",
+      "Hatch..."
+    ],
+    "params": "{points?: [[x,y]] (internal points) and/or handles?: [hex] (closed objects), pattern?: \"ANSI31\", scale?, angle? (degrees), associative? (HPASSOC), separate? (HPSEPARATE: a hatch per point/object), origin?: [x,y] (HPORIGIN) | originMode?: \"current\"|\"bottomLeft\"|\"bottomRight\"|\"topLeft\"|\"topRight\"|\"center\" (HPORIGINMODE), style?: \"normal\"|\"outer\"|\"ignore\" (HPISLANDDETECTION)} — gaps up to HPGAPTOL close",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "he",
+      "-hatchedit"
+    ],
+    "enabled": true,
+    "id": "hatchedit",
+    "interactive": true,
+    "label": "Hatch Edit",
+    "menu": [
+      "Modify",
+      "Object",
+      "Hatch..."
+    ],
+    "params": "{handles?, pattern?, scale?, angle?, gradient?: {name?, color1?, color2?, angle? (degrees), centered?} (makes or changes a gradient fill; `pattern` turns it back), associative?: bool (false unlinks; true links each loop to a closed object of the same shape, or to `boundary` objects), boundary?: [hex], style?, origin? | originMode?, separate?: true, recreate?: \"polyline\"|\"region\", associate?: bool (link to the recreated boundary)}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "hatchpick",
+    "interactive": true,
+    "label": "Hatch Pick",
+    "menu": [],
+    "params": "{points?: [[x,y]] (internal points), handles?: [hex] (closed objects)} (typed: Points, Objects, oRigin or Hatch, then the picks): the Hatch and Gradient dialog's picks, kept in the session; changes nothing",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "hatchtoback",
+    "interactive": false,
+    "label": "Send Hatches to Back",
+    "menu": [
+      "Tools",
+      "Draw Order",
+      "Send Hatches to Back"
+    ],
+    "params": "{} → {moved}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "hatch.patterns",
+    "interactive": false,
+    "label": "Hatch Patterns",
+    "menu": [],
+    "params": "{file?: path to a .pat file | text?: its contents, clear?: bool} → {standard, user, added, warnings} (HATCH also takes patternFile | patternText)",
+    "shortcut": null
+  }
+]
+##### arc
+[
+  {
+    "aliases": [
+      "a"
+    ],
+    "enabled": true,
+    "id": "arc",
+    "interactive": true,
+    "label": "Arc",
+    "menu": [
+      "Draw",
+      "Arc",
+      "3 Points"
+    ],
+    "params": "{p1, p2, p3} | {center, radius, start, end (degrees)} | {start, center, end}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.sce",
+    "interactive": true,
+    "label": "Start, Center, End",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, Center, End"
+    ],
+    "params": "{start, center, end}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.sca",
+    "interactive": true,
+    "label": "Start, Center, Angle",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, Center, Angle"
+    ],
+    "params": "{start, center, angle (degrees, + = CCW)}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.scl",
+    "interactive": true,
+    "label": "Start, Center, Length",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, Center, Length"
+    ],
+    "params": "{start, center, length (chord; negative = major arc)}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.sea",
+    "interactive": true,
+    "label": "Start, End, Angle",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, End, Angle"
+    ],
+    "params": "{start, end, angle (degrees, + = CCW)}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.sed",
+    "interactive": true,
+    "label": "Start, End, Direction",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, End, Direction"
+    ],
+    "params": "{start, end, direction (degrees | [dx,dy])}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.ser",
+    "interactive": true,
+    "label": "Start, End, Radius",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Start, End, Radius"
+    ],
+    "params": "{start, end, radius (negative = major arc)}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.cse",
+    "interactive": true,
+    "label": "Center, Start, End",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Center, Start, End"
+    ],
+    "params": "{center, start, end}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "arc.csa",
+    "interactive": true,
+    "label": "Center, Start, Angle",
+    "menu": [
+      "Draw",
+      "Arc",
+      "Center, Start, Angle"
+    ],
+    "par
+##### circle
+[
+  {
+    "aliases": [
+      "c"
+    ],
+    "enabled": true,
+    "id": "circle",
+    "interactive": true,
+    "label": "Circle",
+    "menu": [
+      "Draw",
+      "Circle",
+      "Center, Radius"
+    ],
+    "params": "{center, radius} | {center, diameter} | {p1, p2} | {p1, p2, p3}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "circle.cd",
+    "interactive": true,
+    "label": "Center, Diameter",
+    "menu": [
+      "Draw",
+      "Circle",
+      "Center, Diameter"
+    ],
+    "params": "{center, diameter}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "circle.2p",
+    "interactive": true,
+    "label": "2 Points",
+    "menu": [
+      "Draw",
+      "Circle",
+      "2 Points"
+    ],
+    "params": "{p1, p2}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "circle.3p",
+    "interactive": true,
+    "label": "3 Points",
+    "menu": [
+      "Draw",
+      "Circle",
+      "3 Points"
+    ],
+    "params": "{p1, p2, p3}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "circle.ttr",
+    "interactive": true,
+    "label": "Tan, Tan, Radius",
+    "menu": [
+      "Draw",
+      "Circle",
+      "Tan, Tan, Radius"
+    ],
+    "params": "{h1, p1, h2, p2, radius} (lines, circles, arcs, polyline segments; nearest solution to the picks)",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "circle.ttt",
+    "interactive": true,
+    "label": "Tan, Tan, Tan",
+    "menu": [
+      "Draw",
+      "Circle",
+      "Tan, Tan, Tan"
+    ],
+    "params": "{h1, p1, h2, p2, h3, p3}",
+    "shortcut": null
+  }
+]
+##### zoom
+[
+  {
+    "aliases": [
+      "z"
+    ],
+    "enabled": true,
+    "id": "zoom",
+    "interactive": true,
+    "label": "Zoom",
+    "menu": [],
+    "params": "{mode: extents|all|window|previous|in|out|center|dynamic|scale|realtime|object, p1?, p2?, center?, height?, factor?, xp?: bool (scale relative to paper space: in a viewport, `factor` paper units per model unit), limits?: bool (scale relative to the limits)} (center/dynamic: `center` + `height`, or `factor` with `xp`/`limits`; realtime: `factor` about the view centre; typed: Enter at the first prompt starts Realtime)",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.realtime",
+    "interactive": true,
+    "label": "Zoom Realtime",
+    "menu": [
+      "View",
+      "Zoom",
+      "Realtime"
+    ],
+    "params": "{factor} (> 1 zooms in, about the view centre); interactive: drag up to zoom in, down to zoom out, Esc or Enter ends",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.dynamic",
+    "interactive": true,
+    "label": "Zoom Dynamic",
+    "menu": [
+      "View",
+      "Zoom",
+      "Dynamic"
+    ],
+    "params": "{center, height}; interactive: a view box over the drawing extents, a point places it, the next sizes it, Enter accepts",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.previous",
+    "interactive": false,
+    "label": "Zoom Previous",
+    "menu": [
+      "View",
+      "Zoom",
+      "Previous"
+    ],
+    "params": "",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.window",
+    "interactive": true,
+    "label": "Zoom Window",
+    "menu": [
+      "View",
+      "Zoom",
+      "Window"
+    ],
+    "params": "{p1, p2}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.in",
+    "interactive": false,
+    "label": "Zoom In",
+    "menu": [
+      "View",
+      "Zoom",
+      "In"
+    ],
+    "params": "",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.out",
+    "interactive": false,
+    "label": "Zoom Out",
+    "menu": [
+      "View",
+      "Zoom",
+      "Out"
+    ],
+    "params": "",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "zoom.all",
+    "interactive": false,
+    "label": "Zoom All",
+    "menu": [
+      "View",
+      "Zoom",
+      "All"
+    ],
+    "params": "",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": 
+##### insert
+[
+  {
+    "aliases": [
+      "i",
+      "-insert",
+      "ddinsert"
+    ],
+    "enabled": true,
+    "id": "insert",
+    "interactive": true,
+    "label": "Block...",
+    "menu": [
+      "Insert",
+      "Block..."
+    ],
+    "params": "{name (\"*NAME\": exploded), file?: DXF/DWG path (defines or redefines block `name`, default the file name, from its model space; base point $INSBASE), at: [x,y], scale?: number | [x, y], rotation? (degrees), basePoint?: [x,y] (block coordinates), attribs?: {TAG: value}, explode?: bool}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "table.insertrow",
+    "interactive": false,
+    "label": "Insert Row",
+    "menu": [],
+    "params": "{handle, row? (insert before; default: append), height?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "table.insertcol",
+    "interactive": false,
+    "label": "Insert Column",
+    "menu": [],
+    "params": "{handle, col? (insert before; default: append), width?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "table.formula",
+    "interactive": false,
+    "label": "Insert Table Formula",
+    "menu": [],
+    "params": "{handle, row, col, function: sum|average|count|min|max|cell|equation, range?: \"A2:B5\" (default: the cells above), cell?: \"A1\", expression?: \"A1*2\"}",
+    "shortcut": null
+  }
+]
+##### block
+[
+  {
+    "aliases": [],
+    "disabledReason": "the clipboard is empty",
+    "enabled": false,
+    "id": "pasteblock",
+    "interactive": true,
+    "label": "Paste as Block",
+    "menu": [
+      "Edit",
+      "Paste as Block"
+    ],
+    "params": "{at?: [x,y]} (insertion point; default: the original coordinates)",
+    "shortcut": "Cmd+Shift+V"
+  },
+  {
+    "aliases": [
+      "b",
+      "bmake"
+    ],
+    "enabled": true,
+    "id": "block",
+    "interactive": true,
+    "label": "Make...",
+    "menu": [
+      "Draw",
+      "Block",
+      "Make..."
+    ],
+    "params": "{name, base: [x,y], handles?, keep?: \"convert\"|\"retain\"|\"delete\" (default \"convert\"), description?, annotative?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "-b"
+    ],
+    "enabled": true,
+    "id": "-block",
+    "interactive": true,
+    "label": "Create Block",
+    "menu": [],
+    "params": "{name, base: [x,y], handles?, keep?: \"delete\"|\"retain\"|\"convert\" (default \"delete\"), description?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "i",
+      "-insert",
+      "ddinsert"
+    ],
+    "enabled": true,
+    "id": "insert",
+    "interactive": true,
+    "label": "Block...",
+    "menu": [
+      "Insert",
+      "Block..."
+    ],
+    "params": "{name (\"*NAME\": exploded), file?: DXF/DWG path (defines or redefines block `name`, default the file name, from its model space; base point $INSBASE), at: [x,y], scale?: number | [x, y], rotation? (degrees), basePoint?: [x,y] (block coordinates), attribs?: {TAG: value}, explode?: bool}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "w"
+    ],
+    "enabled": true,
+    "id": "wblock",
+    "interactive": false,
+    "label": "Write Block",
+    "menu": [],
+    "params": "{path, name? | handles?, base?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "blocks.dynamic",
+    "interactive": false,
+    "label": "Dynamic Block Data",
+    "menu": [],
+    "params": "{name (a block, or \"*Model_Space\" for a drawing that is a dynamic block's own)} → {parameters, actions, other} | null (not a dynamic block)",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "blocks.reference",
+    "interactive": false,
+    "label": "Dynamic Block Reference",
+    "menu": [],
+    "params": "{handle (a block reference)} → {definition, values (by parameter graph id), properties: [{name, value, choices}]} | null (not a dynamic block reference)",
+    "shortcut": null
+  },
+  {
+    "aliases":
+##### color
+[
+  {
+    "aliases": [
+      "col",
+      "colour"
+    ],
+    "enabled": true,
+    "id": "color",
+    "interactive": false,
+    "label": "Color...",
+    "menu": [
+      "Format",
+      "Color..."
+    ],
+    "params": "{color: \"ByLayer\" | \"red\" | 1..255 | \"r,g,b\"}",
+    "shortcut": null
+  }
+]
+##### style
+[
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "mlstyle",
+    "interactive": false,
+    "label": "Multiline Style...",
+    "menu": [
+      "Format",
+      "Multiline Style..."
+    ],
+    "params": "{} → styles | {name, description?, elements?: [{offset, color?, linetype?}], fill?: color|false, joints?, startCaps?/endCaps?: {line?, outerArc?, innerArcs?, angle? (degrees)}, copyFrom?, current? (default true)} | {delete: name} | {name, rename: newName}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "dimstyle.update",
+    "interactive": true,
+    "label": "Update",
+    "menu": [
+      "Dimension",
+      "Update"
+    ],
+    "params": "{handles?}",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "pickstyle",
+    "interactive": true,
+    "label": "Group Selection",
+    "menu": [],
+    "params": "{value?: 0 none | 1 group selection | 2 associative hatch | 3 both} (no value: group selection on/off) → {value, message}",
+    "shortcut": "Cmd+Shift+A"
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "plotstyle",
+    "interactive": false,
+    "label": "Plot Style...",
+    "menu": [
+      "Format",
+      "Plot Style..."
+    ],
+    "params": "{name?: \"ByLayer\"|\"ByBlock\"|style name, handles?|handle? (default: the selection; nothing selected sets the current plot style for new objects, CPLOTSTYLE)} (no name: reports the current style and the named styles)",
+    "shortcut": null
+  },
+  {
+    "aliases": [],
+    "enabled": true,
+    "id": "stylesmanager",
+    "interactive": false,
+    "label": "Plot Style Manager...",
+    "menu": [
+      "File",
+      "Plot Styles..."
+    ],
+    "params": "{action?: list (default)|get|new|set|delete|load|save, name?: table (\"x.ctb\"/\"x.stb\"), kind?: colorDependent|named (new), from?: table to copy (new), description?, style?: {name, color?: \"#rrggbb\"|null, grayscale?, screening?: 0-100, linetype?: name|null, lineweight?: mm|null, end?, join?, fill?, description?} (set), removeStyle?: name (set, named tables), path? (load/save; save without one returns `text`), text? (load)}",
+    "shortcut": null
+  },
+  {
+    "aliases": [
+      "st"
+    ],
+    "enabled": true,
+    "id": "style",
+    "interactive": false,
+    "label": "Text Style...",
+    "menu": [
+      "Format",
+      "Text Style..."
+    ],
+    "params": "{name, font?, bigFont?, height?, widthFactor?, oblique? (degrees), backwards?, upsideDown?, vertical?, annotative?, current?} → styles",
+    "sho
